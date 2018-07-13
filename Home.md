@@ -4,7 +4,7 @@ This wiki is designed to give you a complete insight to the eVR (Electronic Vill
 
 ## What is eVR?
 
-eVR is a abbreviated as Electronic Village Register. As the name suggests, this is an electronic register to replace the existing hard copy register that Village Headmen and their Clerks use to record person details of all citizens and visitors residing in the Headmen's villages.
+eVR is abbreviated as Electronic Village Register. As the name suggests, this is an electronic register to replace the existing hard copy register that Village Headmen and their Clerks use to record person details of all citizens and visitors residing in the Headmen's villages.
 
 
 
